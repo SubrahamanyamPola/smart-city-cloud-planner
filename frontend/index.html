@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart City Cloud Planner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero-card">
+      <div>
+        <p class="eyebrow">Scalable Cloud Programming CA Project</p>
+        <h1>Smart City Cloud Planner</h1>
+        <p class="subtitle">A cloud-native planner that combines your backend API, a partner API, and public APIs for weather and country insights.</p>
+      </div>
+      <div class="badges">
+        <span>Own API</span>
+        <span>Partner API</span>
+        <span>Open-Meteo</span>
+        <span>REST Countries</span>
+      </div>
+    </header>
+
+    <main class="grid-layout">
+      <section class="panel form-panel">
+        <h2>Plan Builder</h2>
+        <form id="planForm">
+          <label>City
+            <input type="text" id="city" placeholder="Dublin" required />
+          </label>
+          <label>Budget (€)
+            <input type="number" id="budget" min="50" step="10" value="300" required />
+          </label>
+          <label>Days
+            <input type="number" id="days" min="1" max="10" value="3" required />
+          </label>
+          <label>Interests
+            <div class="chips">
+              <label><input type="checkbox" value="food" /> Food</label>
+              <label><input type="checkbox" value="culture" /> Culture</label>
+              <label><input type="checkbox" value="nature" /> Nature</label>
+              <label><input type="checkbox" value="shopping" /> Shopping</label>
+              <label><input type="checkbox" value="nightlife" /> Nightlife</label>
+            </div>
+          </label>
+          <button type="submit">Generate Plan</button>
+        </form>
+        <div id="statusBox" class="status muted">Submit a city to build your cloud-generated plan.</div>
+      </section>
+
+      <section class="panel result-panel">
+        <h2>Results</h2>
+        <div id="results" class="results-placeholder">No plan generated yet.</div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
